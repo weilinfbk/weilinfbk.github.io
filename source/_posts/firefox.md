@@ -2,12 +2,13 @@
 title: Android上真正的Firefox分支有哪些？
 date: 2026-11-16 12:42:07
 tags: Firefox Browser
-cover: https://imgur.com/gallery/moving-from-chrome-to-firefox-J2G1Xrw
+cover: 
 ---
 Android 上 Firefox 各分支的差異：反 Google 使用者有哪些選擇？
 
-![Firefox](https://imgur.com/UDPPxzX)
-Android 主流瀏覽器有九成基於 Chromium／Chrome 開發，真正使用 Firefox／Gecko 體系的市佔率只有個位數。本文整理幾個主要、仍有跟著 Firefox 上游更新的 Android Firefox 分支，包括 Firefox、Firefox Focus、Fennec F-Droid 與 IronFox，並討論想盡量避開 Google 生態的人可以怎麼選。
+![Firefox](https://imgur.com/UDPPxzX.jpg)
+
+Android 主流瀏覽器有九成基於 Chromium／Chrome 開發，真正使用 Firefox／Gecko 體系的市佔率只有個位數。本文整理幾個主要、仍有跟著 Firefox 上游更新的 Android Firefox 分支，包括 Firefox、Firefox Focus、Fennec F-Droid 與 IronFox，並討論想盡量避開 Google 生態的人可以怎麼選
 
 先說明範圍：iOS 上的 Firefox 並非真正的 Gecko，而是 Safari 套殼；Reynard Browser 的做法也尚未被採用，因此本文不討論 iOS。Android 上 Firefox 的分支還有很多，例如 IceRaven、WaterFox、WebLibre 等；本文只聚焦在上述四個較主要、且有持續跟隨上游的專案。
 
